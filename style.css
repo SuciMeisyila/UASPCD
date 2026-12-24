@@ -1,0 +1,98 @@
+:root {
+  color-scheme: light;
+}
+body {
+  margin: 0 auto;
+  max-width: 1150px;
+  padding: 16px;
+  background: #f6f1ea;
+  color: #3b2f28;
+  font:
+    14px/1.5 "Segoe UI",
+    Arial,
+    sans-serif;
+}
+h1 {
+  font-size: 19px;
+  font-weight: 500;
+  margin: 0 0 14px;
+  padding: 14px 18px;
+  background: #8b6a55;
+  color: #fff;
+  border-radius: 6px;
+}
+.bar,
+.grid {
+  display: grid;
+  gap: 14px;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+}
+.bar,
+figure {
+  background: #fff;
+  border: 1px solid #e0d3c5;
+  border-radius: 6px;
+}
+.bar {
+  padding: 14px;
+  margin-bottom: 14px;
+}
+label {
+  font-weight: 400;
+}
+select,
+input {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  font: inherit;
+  margin-top: 4px;
+  accent-color: #8b6a55;
+}
+select {
+  padding: 5px;
+  background: #fff;
+}
+input::file-selector-button {
+  font: inherit;
+  background: #8b6a55;
+  color: #fff;
+  border: 0;
+  border-radius: 4px;
+  padding: 5px 10px;
+  margin-right: 8px;
+}
+figure {
+  margin: 0;
+  padding: 10px;
+  min-width: 0;
+  font-weight: 400;
+}
+canvas {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 8px auto 0;
+}
+#ca,
+#cb {
+  cursor: pointer;
+}
+#info {
+  white-space: pre-line;
+  background: #eee4d8;
+  border-radius: 6px;
+  padding: 10px 14px;
+}
+[hidden] {
+  display: none !important;
+}
+optgroup {
+  font-weight: 500;
+  font-style: normal;
+  color: #8b6a55;
+}
+option {
+  font-weight: 400;
+  color: #3b2f28;
+}

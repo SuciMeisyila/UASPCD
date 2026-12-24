@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Aplikasi Pengolahan Citra</title>
+    <meta
+      name="claude:search"
+      content="Aplikasi web pengolahan citra digital. Pengguna mengunggah gambar lalu mencoba konversi warna, operasi piksel, histogram, transformasi geometri, filter spasial, dan kompresi."
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>Aplikasi Pengolahan Citra</h1>
+    <div class="bar">
+      <label>Gambar utama (A)<input type="file" id="f1" accept="image/*" /></label>
+      <label
+        >Gambar kedua (B), untuk aritmetika, logika, matching<input
+          type="file"
+          id="f2"
+          accept="image/*"
+      /></label>
+      <label>Fitur<select id="op"></select></label>
+      <div>
+        <label id="lp"></label><input type="range" id="p" /><label id="lq"></label
+        ><input type="range" id="q" />
+      </div>
+    </div>
+    <div class="grid">
+      <figure>Citra A<canvas id="ca"></canvas></figure>
+      <figure>Citra B<canvas id="cb"></canvas></figure>
+      <figure>Hasil<canvas id="co"></canvas></figure>
+    </div>
+    <p id="info"></p>
+    <label
+      >Jenis histogram<select id="ht">
+        <option value="g">Grayscale</option>
+        <option value="r">RGB</option>
+        <option value="n">Normalisasi (grayscale)</option>
+      </select></label
+    >
+    <div class="grid" style="margin-top: 12px">
+      <figure>
+        Histogram A<canvas id="h1" width="256" height="140"></canvas
+        ><small id="m1"></small>
+      </figure>
+      <figure>
+        Histogram hasil<canvas id="h2" width="256" height="140"></canvas
+        ><small id="m2"></small>
+      </figure>
+    </div>
+    <script src="dasar.js"></script>
+    <script src="fitur.js"></script>
+    <script src="tampilan.js"></script>
+  </body>
+</html>
